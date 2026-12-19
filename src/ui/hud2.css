@@ -1,0 +1,8 @@
+/* hud2.css —— HUD 补充样式（占位实现，保证 index.html 引用不 404） */
+.hud2-root{position:fixed;inset:0;pointer-events:none;z-index:40}
+.hud2-root .hud2-tip{position:absolute;left:50%;bottom:22%;transform:translateX(-50%);
+  font:600 13px/1.5 system-ui,sans-serif;color:#ffd9d9;background:rgba(60,0,0,.45);
+  padding:4px 10px;border:1px solid rgba(255,60,60,.35);border-radius:3px;letter-spacing:1px}
+.hud2-root .hud2-combo{position:absolute;right:8%;top:26%;font:800 22px/1 system-ui,sans-serif;
+  color:#ff4d4d;text-shadow:0 0 12px rgba(255,0,0,.7)}
+.hud2-hidden{display:none!important}

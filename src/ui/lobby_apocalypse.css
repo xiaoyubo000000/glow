@@ -1,0 +1,24 @@
+
+
+/* ==== 地图选择器（末日战术风） ==== */
+#mapPick{display:none;position:fixed;inset:0;z-index:96;background:rgba(6,2,3,.93);
+  backdrop-filter:blur(7px);-webkit-backdrop-filter:blur(7px);align-items:center;justify-content:center;padding:16px;}
+#mapPick.on{display:flex;}
+.mpWrap{width:100%;max-width:420px;max-height:82vh;overflow:auto;
+  border:1px solid rgba(255,48,64,.34);background:linear-gradient(180deg,rgba(20,6,8,.96),rgba(8,3,4,.96));
+  clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px);}
+.mpHead{padding:11px 14px;font-size:12px;letter-spacing:3px;color:#ff3040;font-weight:700;
+  border-bottom:1px solid rgba(255,48,64,.24);text-transform:uppercase;}
+.mpList{padding:8px;}
+.mpItem{position:relative;padding:10px 12px;margin-bottom:6px;cursor:pointer;overflow:hidden;
+  border:1px solid rgba(255,255,255,.07);background:rgba(255,255,255,.02);transition:.16s;}
+.mpItem:hover{background:rgba(255,48,64,.09);border-color:rgba(255,48,64,.34);transform:translateX(2px);}
+.mpItem.on{border-color:#ff3040;background:rgba(255,48,64,.13);box-shadow:inset 3px 0 0 #ff3040;}
+.mpName{font-size:13px;font-weight:700;color:#e8dcdc;letter-spacing:1px;}
+.mpItem.on .mpName{color:#ff5a68;}
+.mpDesc{font-size:9.5px;color:#8d7d7d;margin-top:3px;line-height:1.5;}
+.mpMeta{display:flex;gap:8px;margin-top:5px;flex-wrap:wrap;}
+.mpTag{font-size:8px;padding:1.5px 5px;border:1px solid rgba(255,48,64,.3);color:#ff8a94;letter-spacing:.5px;}
+.mpTag.b{ border-color:rgba(0,255,204,.3);color:#00ffcc;}
+.mpFoot{padding:8px 12px 11px;font-size:8.5px;color:#6d5f5f;border-top:1px solid rgba(255,255,255,.06);line-height:1.6;}
+@media (max-width:520px){ .mpWrap{max-width:94vw;} .mpName{font-size:12px;} }
